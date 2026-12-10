@@ -1,0 +1,10 @@
+:root{--ink:#14303a;--bg:#f3f7f6;--card:#fff;--main:#0f5b63;--gold:#b58a2a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 'IBM Plex Sans Arabic',Tahoma,sans-serif}
+header,main,footer{max-width:760px;margin:auto;padding:16px}header,nav{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}a{color:var(--main)}
+h1,h2{font-family:Amiri,serif;line-height:1.4}
+#calc{background:var(--card);padding:18px;border-top:5px solid var(--gold);border-radius:8px}
+[data-p]{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;align-items:end}[hidden]{display:none!important}
+label{display:block}input,select{display:block;width:100%;padding:10px;font:inherit;border:1px solid #b9ccca;border-radius:6px}.c input{display:inline;width:auto}
+button{font:inherit;padding:8px 14px;border:1px solid var(--main);border-radius:6px;background:none;color:var(--main);cursor:pointer}
+#tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}[aria-pressed=true],#go{background:var(--main);color:#fff}#go{width:100%;margin-top:16px}
+output{display:block;margin-top:12px;font-size:1.2rem;font-weight:600}footer{font-size:.85rem}
