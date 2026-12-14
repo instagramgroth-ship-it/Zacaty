@@ -7,4 +7,7 @@ h1,h2{font-family:Amiri,serif;line-height:1.4}
 label{display:block}input,select{display:block;width:100%;padding:10px;font:inherit;border:1px solid #b9ccca;border-radius:6px}.c input{display:inline;width:auto}
 button{font:inherit;padding:8px 14px;border:1px solid var(--main);border-radius:6px;background:none;color:var(--main);cursor:pointer}
 #tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}[aria-pressed=true],#go{background:var(--main);color:#fff}#go{width:100%;margin-top:16px}
-output{display:block;margin-top:12px;font-size:1.2rem;font-weight:600}footer{font-size:.85rem}
+[data-p] h3{grid-column:1/-1;margin:8px 0 0}output{white-space:pre-line;display:block;margin-top:12px;font-size:1.2rem;font-weight:600}footer{font-size:.85rem}
+
+:root{color-scheme:light}input,select{background:var(--card);color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e4eeec;--bg:#0f1a1d;--card:#18272b;--main:#4fb3bb}[aria-pressed=true],#go{color:#08191c}}
