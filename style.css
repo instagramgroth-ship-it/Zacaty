@@ -11,3 +11,4 @@ button{font:inherit;padding:8px 14px;border:1px solid var(--main);border-radius:
 
 :root{color-scheme:light}input,select{background:var(--card);color:var(--ink)}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e4eeec;--bg:#0f1a1d;--card:#18272b;--main:#4fb3bb}[aria-pressed=true],#go{color:#08191c}}
+#tabs button{flex:1;padding:8px 4px}
